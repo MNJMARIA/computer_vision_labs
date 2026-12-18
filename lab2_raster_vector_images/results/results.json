@@ -1,0 +1,175 @@
+{
+  "g2": {
+    "zabirya_landsat": 141,
+    "kpi_bing": 30,
+    "kpi_bing_manual": 24
+  },
+  "g1_stats": {
+    "bing_kpi.png": {
+      "mean": 74.1,
+      "std": 33.9,
+      "p5": 22.0,
+      "p95": 133.0,
+      "contrast": 111.0
+    },
+    "landsat_kpi.png": {
+      "mean": 69.6,
+      "std": 21.4,
+      "p5": 36.0,
+      "p95": 106.0,
+      "contrast": 70.0
+    }
+  },
+  "g1": {
+    "table": [
+      {
+        "color": "gray",
+        "method": "canny",
+        "hu": 0.14958602301405455,
+        "iou": 0.7754620503798199,
+        "corr": 0.21970256764507626
+      },
+      {
+        "color": "gray",
+        "method": "otsu",
+        "hu": 0.038866339911409864,
+        "iou": 0.910782706827525,
+        "corr": 0.49947649129234767
+      },
+      {
+        "color": "gray",
+        "method": "gabor",
+        "hu": 280.2447128776218,
+        "iou": 0.12049519946925032,
+        "corr": 0.3235242107222299
+      },
+      {
+        "color": "clahe",
+        "method": "canny",
+        "hu": 0.00855249918105161,
+        "iou": 0.968330475513362,
+        "corr": 0.3012165670966342
+      },
+      {
+        "color": "clahe",
+        "method": "otsu",
+        "hu": 0.032192585105026206,
+        "iou": 0.9391099188778643,
+        "corr": 0.5776211906246903
+      },
+      {
+        "color": "clahe",
+        "method": "gabor",
+        "hu": 0.027261031693890936,
+        "iou": 0.8918598102978037,
+        "corr": 0.48211979956994916
+      },
+      {
+        "color": "equalize",
+        "method": "canny",
+        "hu": 0.00960491530180796,
+        "iou": 0.969307174219073,
+        "corr": 0.3325930255970086
+      },
+      {
+        "color": "equalize",
+        "method": "otsu",
+        "hu": 0.030786960454465384,
+        "iou": 0.9114409118955606,
+        "corr": 0.5519303639990321
+      },
+      {
+        "color": "equalize",
+        "method": "gabor",
+        "hu": 0.08248105276608855,
+        "iou": 0.8547875357289263,
+        "corr": 0.5236295444778588
+      },
+      {
+        "color": "negative",
+        "method": "canny",
+        "hu": 0.14919351727413138,
+        "iou": 0.775322619559013,
+        "corr": 0.21938633038995287
+      },
+      {
+        "color": "negative",
+        "method": "otsu",
+        "hu": 0.10818520503767748,
+        "iou": 0.8043144592081382,
+        "corr": 0.49957441870825825
+      },
+      {
+        "color": "negative",
+        "method": "gabor",
+        "hu": 0.10042755856692331,
+        "iou": 0.7294145972346426,
+        "corr": 0.3538972427765139
+      },
+      {
+        "color": "sepia",
+        "method": "canny",
+        "hu": 0.03610468388909624,
+        "iou": 0.8493020234713874,
+        "corr": 0.23266713507126116
+      },
+      {
+        "color": "sepia",
+        "method": "otsu",
+        "hu": 0.03814990669193474,
+        "iou": 0.9111914754133597,
+        "corr": 0.5015110210399262
+      },
+      {
+        "color": "sepia",
+        "method": "gabor",
+        "hu": 198.68258677826344,
+        "iou": 0.12191183896366209,
+        "corr": 0.3232223341703599
+      }
+    ],
+    "best": {
+      "color": "clahe",
+      "method": "otsu",
+      "hu": 0.032192585105026206,
+      "iou": 0.9391099188778643,
+      "corr": 0.5776211906246903
+    },
+    "sift_good": 106
+  },
+  "g3": {
+    "etalon_manual": 24,
+    "bing_config_count": 24,
+    "bing_config_f1": 0.167,
+    "bing_best_params": {
+      "color": "gray",
+      "blur": 3,
+      "method": "adaptive",
+      "invert": false,
+      "kernel": 5,
+      "amin": 0.002,
+      "amax": 0.05,
+      "solidity": 0.5
+    },
+    "bing_best_count": 23,
+    "bing_best_f1": 0.255,
+    "landsat_naive": 24,
+    "f1_naive": 0.125,
+    "combos_total": 2160,
+    "combos_exact": 14,
+    "best_params": {
+      "color": "gray",
+      "blur": 3,
+      "method": "adaptive",
+      "invert": false,
+      "kernel": 7,
+      "amin": 0.001,
+      "amax": 0.05,
+      "solidity": 0.5
+    },
+    "best_count": 24,
+    "best_f1": 0.25,
+    "best_precision": 0.25,
+    "best_recall": 0.25
+  }
+}

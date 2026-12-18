@@ -1,0 +1,6 @@
+color,blur,method,invert,kernel,amin,solidity,count,f1
+gray,3,adaptive,False,7,0.001,0.5,24,0.25
+gray,3,adaptive,False,7,0.0005,0.8,24,0.125
+gray,5,adaptive,False,7,0.0005,0.8,24,0.125
+clahe,5,adaptive,False,7,0.002,0.5,24,0.125
+gray,3,otsu,False,7,0.0005,0.5,24,0.083
